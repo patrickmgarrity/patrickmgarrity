@@ -16,6 +16,7 @@ He is a seasoned cybersecurity professional with over 15 years of experience in 
 ## :bar_chart: Security Research
 | Research Projects |
 | -- |
+| [The 2026 Rise in Known Exploited Vulnerabilities](https://www.vulncheck.com/blog/exploitation-on-the-rise) |
 | [Attackers Exploit CVEs to Harvest Credentials](https://www.vulncheck.com/blog/credential-harvesting) |
 | [Exploitation Flows Targeting Japan](https://www.vulncheck.com/blog/exploitation-activity-targeting-japan) |
 | [After 7-months, Glasswing Overwelms Maintainers with Underwhelming Findings](https://www.vulncheck.com/blog/anthropic-glasswing-november-update) |

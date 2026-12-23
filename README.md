@@ -99,7 +99,7 @@ He is a seasoned cybersecurity professional with over 15 years of experience in 
 | -- | -- |
 | The Game - Pax8 | [A Security Researcher's View of an AI Powered Future](https://www.youtube.com/watch?v=739I43iollo&list=PLXPTzZxp2mba14tIorL3XvUx-jcgjoswV&index=1) |
 | Future of Threat Intelligence (FoTI) Podcast | [CVSS Scores Are Lying To You](https://www.team-cymru.com/podcast/cvss-scores-zero-day-vulnerability) |
-| From Noise to Signal | [Past, Present & Future of CISA KEV w/ Patrick Garrity](youtube.com/watch?v=VHlHAtbrAh8&feature=youtu.be) |
+| From Noise to Signal | [Past, Present & Future of CISA KEV w/ Patrick Garrity](https://www.youtube.com/watch?v=VHlHAtbrAh8) |
 | Threatcon1 | [Network Edge Security: The Attack Surface Everyone Underestimates - Saeed Abbasi of Qualys](https://www.youtube.com/watch?v=bcEtqSZ92NA)|
 | Threatcon1 | [Why Hackers Are Targeting Edge Devices - Ryan Dewhurst of watchTowr](https://www.youtube.com/watch?v=W7uAxFvgyXg)|
 | Run Zero Day | [The network edge: EOL and exploitation](https://www.youtube.com/watch?v=48LP4_X5_fg) |
@@ -113,7 +113,7 @@ He is a seasoned cybersecurity professional with over 15 years of experience in 
 | Threatcon1 | [CVE's Emerging Threats and Horror Movies with Tod Beardsley (RunZero)](https://www.youtube.com/watch?v=v4nrIc6d0Hw&t) |
 | Threatcon1 | [The Ins and Outs of Offensive Cyber with Andrew Boyd](https://www.youtube.com/watch?v=E5Zbdok3rNQ&t=1s) |
 | Threatcon1 | [Cyber Summer Break with Jen Easterly](https://www.youtube.com/watch?v=DFajICtS7Vc) |
-| CISO Tradecraft | [Understanding Vulnerabilities, Exploits, and Cybersecurity]() |
+| CISO Tradecraft | [Understanding Vulnerabilities, Exploits, and Cybersecurity](https://music.youtube.com/podcast/j7XobHHri7o) |
 | Open Source Security | [CVE update with Patrick Garrity](https://youtu.be/qyMCb8jELZQ?si=5uz7bv2NGVKFdVjN) |
 | Resilient Cyber | [The Potential Collapse of CVE & Implications for Cyber](https://www.youtube.com/watch?v=8WB34h-ztE4)
 | GRC Academy | [Why Threat Intel is Essential for Vulnerability Management with Patrick Garrity](https://www.youtube.com/watch?v=KYZdfHYh4AE) |
